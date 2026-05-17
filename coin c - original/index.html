@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1635198841078633');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1635198841078633&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coin Carriere - Recrutez le bon Barista plus vite</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts (Plus Jakarta Sans & Arabic Font) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#0E3B76',
+                            darkBlue: '#0A2540',
+                            lime: '#D2EC32',
+                            limeDark: '#B9D11C',
+                            lightBg: '#F8FAFC',
+                            accent: '#3B82F6'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'Tajawal', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .lime-glow {
+            box-shadow: 0 4px 20px -2px rgba(210, 236, 50, 0.4);
+        }
+        .text-stroke {
+            -webkit-text-stroke: 1px #0E3B76;
+            color: transparent;
+        }
+        .custom-pattern {
+            background-color: #f8fafc;
+            background-image: radial-gradient(#cbd5e1 0.75px, transparent 0.75px), radial-gradient(#cbd5e1 0.75px, #f8fafc 0.75px);
+            background-size: 30px 30px;
+            background-position: 0 0, 15px 15px;
+        }
+    </style>
+</head>
+<body class="font-sans text-slate-800 bg-white selection:bg-brand-lime selection:text-brand-darkBlue overflow-x-hidden">
+
+    <!-- Nav Bar -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-100 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Logo -->
+             <a href="#" class="flex items-center gap-2">
+                <img src="Logo1.png" alt="Coin Carriere logo" class="h-10 w-auto object-contain" />
+            </a>
+
+            <!-- Navigation Actions -->
+            <div class="flex items-center gap-4">
+                <a href="https://coincarriere.com/login" target="_blank" class="bg-brand-lime hover:bg-brand-limeDark text-brand-darkBlue font-bold px-6 py-2.5 rounded-full transition-all duration-200 transform hover:scale-[1.02] active:scale-[0.98] shadow-sm hover:shadow-md">
+                Connexion
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden pt-8 pb-20 md:py-24 custom-pattern">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Hero Left Content -->
+                <div class="lg:col-span-7 text-left space-y-6 z-10">
+                    <div class="inline-flex items-center gap-2 bg-blue-50 border border-blue-100 text-brand-blue px-4 py-1.5 rounded-full text-sm font-semibold">
+                        <span class="flex h-2 w-2 rounded-full bg-blue-600 animate-ping"></span>
+                        N°1 du Recrutement Barista au Maroc
+                    </div>
+                    
+                    <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-brand-darkBlue tracking-tight leading-tight">
+                        Coffee shops & Cafés : <br>
+                        <span class="text-brand-blue">Recrutez le bon Barista</span> <br>
+                        <span class="bg-brand-lime px-2.5 py-1 inline-block rounded-lg transform -rotate-1 hover:rotate-0 transition-transform duration-300">plus vite</span>
+                    </h1>
+                    
+                    <p class="text-lg md:text-xl text-slate-600 font-medium max-w-2xl">
+                        Simplifiez votre recrutement et recevez instantanément des profils de baristas qualifiés et disponibles près de chez vous
+                    </p>
+
+                    <div class="pt-4 flex flex-col sm:flex-row gap-4">
+                        <a href="https://coincarriere.com/register?type=company" target="_blank" class="bg-brand-lime hover:bg-brand-limeDark text-brand-darkBlue font-extrabold px-8 py-4 rounded-full text-lg shadow-lg hover:shadow-xl transition-all duration-200 text-center transform hover:-translate-y-0.5">
+                         Publier votre annonce maintenant
+                        </a>
+                    </div>
+
+                    <!-- Small Social Proof -->
+                    <div class="pt-6 flex items-center gap-6 text-sm text-slate-500">
+<p>Plus de <strong class="text-brand-darkBlue font-semibold text-2xl">+500 cafés</strong> font confiance à notre plateforme</p>
+                    </div>
+                </div>
+
+                <!-- Hero Right Content (Visual mockup recreated) -->
+                <div class="lg:col-span-5 relative">
+                    <!-- Decorative shapes -->
+                    <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-brand-blue/10 rounded-full blur-3xl"></div>
+                    
+                    
+                            
+                            
+
+                            <!-- Barista Avatar / SVG drawing -->
+                            <img src="coin1.png" alt="coin1" class="w-100 h-100 z-10 object-contain ml-4" />
+
+
+                    
+
+                    
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted By / Partners Section -->
+    <section class="py-12 border-y border-slate-100 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p class="text-center text-xs font-bold uppercase tracking-wider text-slate-400 mb-8">
+                LES ENTREPRISES BIENTÔT PARMI NOUS
+            </p>
+           <style>
+    @keyframes scroll {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
+    }
+    .logo-scroll {
+        display: flex;
+        animation: scroll 20s linear infinite;
+        width: max-content;
+    }
+    .logo-scroll:hover {
+        animation-play-state: paused;
+    }
+</style>
+
+<div class="overflow-hidden w-full">
+    <div class="logo-scroll">
+        <!-- First set -->
+        <div class="flex items-center gap-12 px-6">
+            <img src="c1.png" alt="cafe1" class="h-10 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" />
+            <img src="c2.png" alt="cafe2" class="h-10 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" />
+            <img src="c3.png" alt="cafe3" class="h-10 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" />
+            <img src="c4.png" alt="cafe4" class="h-10 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" />
+            <img src="c5.png" alt="cafe5" class="h-10 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" />
+            <img src="c6.png" alt="cafe6" class="h-10 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" />
+            <img src="c7.png" alt="cafe7" class="h-10 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" />
+            <img src="c8.png" alt="cafe8" class="h-10 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" />
+            <img src="c9.png" alt="cafe9" class="h-10 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" />
+            <img src="c10.png" alt="cafe10" class="h-10 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" />
+        </div>
+        <!-- Duplicate set for seamless loop -->
+        <div class="flex items-center gap-12 px-6">
+            <img src="c1.png" alt="cafe1" class="h-10 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" />
+            <img src="c2.png" alt="cafe2" class="h-10 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" />
+            <img src="c3.png" alt="cafe3" class="h-10 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" />
+            <img src="c4.png" alt="cafe4" class="h-10 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" />
+            <img src="c5.png" alt="cafe5" class="h-10 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" />
+            <img src="c6.png" alt="cafe6" class="h-10 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" />
+            <img src="c7.png" alt="cafe7" class="h-10 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" />
+            <img src="c8.png" alt="cafe8" class="h-10 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" />
+            <img src="c9.png" alt="cafe9" class="h-10 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" />
+            <img src="c10.png" alt="cafe10" class="h-10 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" />
+        </div>
+    </div>
+</div>
+        </div>
+    </section>
+
+    <!-- 4 Steps Recruitment Section -->
+    <section id="how-it-works" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="text-brand-accent font-bold text-sm uppercase tracking-wider">Simple et efficace</span>
+            <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-brand-darkBlue">
+                Votre recrutement en <span class="text-brand-blue">4 étapes</span>
+            </h2>
+            <p class="mt-4 text-lg text-slate-600 max-w-2xl mx-auto">
+                Un processus clair et optimisé pour trouver votre prochain talent de la restauration
+            </p>
+
+            <!-- Steps Grid -->
+            <div class="mt-16 grid grid-cols-1 md:grid-cols-4 gap-8 relative">
+                <!-- Connecting Line (Desktop) -->
+                <div class="hidden md:block absolute top-12 left-[12%] right-[12%] h-0.5 bg-slate-200 -z-0"></div>
+
+                <!-- Step 1 -->
+                <div class="relative bg-white p-6 rounded-2xl shadow-sm border border-slate-100 z-10 flex flex-col items-center">
+                    <div class="w-14 h-14 rounded-full bg-slate-100 border border-slate-200 flex items-center justify-center text-xl font-bold text-brand-blue mb-6">
+                        1
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-darkBlue mb-2">Publiez</h3>
+                    <p class="text-slate-500 text-sm">
+                        Créez votre offre saisonnière ou CDI en moins de 3 minutes chrono
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative bg-white p-6 rounded-2xl shadow-sm border border-slate-100 z-10 flex flex-col items-center">
+                    <div class="w-14 h-14 rounded-full bg-slate-100 border border-slate-200 flex items-center justify-center text-xl font-bold text-brand-blue mb-6">
+                        2
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-darkBlue mb-2">Recevez</h3>
+                    <p class="text-slate-500 text-sm">
+                        Les candidats qualifiés de votre ville sont immédiatement notifiés et postulent
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative bg-white p-6 rounded-2xl shadow-sm border border-slate-100 z-10 flex flex-col items-center">
+                    <div class="w-14 h-14 rounded-full bg-slate-100 border border-slate-200 flex items-center justify-center text-xl font-bold text-brand-blue mb-6">
+                        3
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-darkBlue mb-2">Évaluez</h3>
+                    <p class="text-slate-500 text-sm">
+                        Utilisez notre pipeline visuel intuitif pour trier et filtrer vos futurs Baristas
+                    </p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="relative bg-brand-darkBlue p-6 rounded-2xl shadow-lg border border-brand-lime/20 z-10 flex flex-col items-center text-white">
+                    <div class="w-14 h-14 rounded-full bg-brand-lime text-brand-darkBlue flex items-center justify-center text-xl font-black mb-6">
+                        4
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-lime mb-2">Embauchez</h3>
+                    <p class="text-slate-300 text-sm">
+                        Prenez contact directement par téléphone ou chat et intégrez votre nouvelle recrue !
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- More than a simple Job site features section -->
+    <section class="py-20 bg-brand-darkBlue text-white relative overflow-hidden">
+        <!-- Floating Stars/Dust (simulated from screenshot dots) -->
+        <div class="absolute inset-0 opacity-20 pointer-events-none">
+            <div class="absolute top-10 left-12 w-2 h-2 bg-brand-lime rounded-full"></div>
+            <div class="absolute top-1/3 right-1/4 w-3 h-3 bg-brand-lime rounded-full"></div>
+            <div class="absolute bottom-12 left-1/3 w-1.5 h-1.5 bg-brand-lime rounded-full"></div>
+            <div class="absolute top-2/3 left-10 w-2.5 h-2.5 bg-brand-lime rounded-full"></div>
+            <div class="absolute bottom-20 right-10 w-2 h-2 bg-brand-lime rounded-full"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h2 class="text-3xl sm:text-4xl font-extrabold">Plus qu'un simple site d'emploi</h2>
+            <p class="mt-4 text-slate-300 max-w-2xl mx-auto">
+                Les outils essentiels, sans la complexité. Prêt à l'emploi dès le premier jour
+            </p>
+
+            <!-- Features Grid -->
+            <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Feature 1 -->
+                <div class="bg-blue-950/40 border border-slate-800 p-8 rounded-2xl flex flex-col items-center hover:border-brand-lime/40 transition-colors group">
+                    <div class="w-16 h-16 rounded-2xl bg-brand-blue flex items-center justify-center text-brand-lime text-2xl mb-6 shadow-md group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-bullhorn"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Pipeline Visuel</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Suivez chaque candidature d'un coup d'œil, du premier contact à l'embauche définitive
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="bg-blue-950/40 border border-slate-800 p-8 rounded-2xl flex flex-col items-center hover:border-brand-lime/40 transition-colors group">
+                    <div class="w-16 h-16 rounded-2xl bg-brand-blue flex items-center justify-center text-brand-lime text-2xl mb-6 shadow-md group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Travail en équipe</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Partagez les profils avec vos responsables de salle et décidez ensemble des meilleurs candidats
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="bg-blue-950/40 border border-slate-800 p-8 rounded-2xl flex flex-col items-center hover:border-brand-lime/40 transition-colors group">
+                    <div class="w-16 h-16 rounded-2xl bg-brand-blue flex items-center justify-center text-brand-lime text-2xl mb-6 shadow-md group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-calendar-check"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Entretiens intégrés</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Planifiez vos rendez-vous directement depuis la plateforme sans appels incessants
+                    </p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="bg-blue-950/40 border border-slate-800 p-8 rounded-2xl flex flex-col items-center hover:border-brand-lime/40 transition-colors group">
+                    <div class="w-16 h-16 rounded-2xl bg-brand-blue flex items-center justify-center text-brand-lime text-2xl mb-6 shadow-md group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-address-card"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Page Carrière</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Votre propre page de recrutement auto-générée pour valoriser votre établissement au Maroc
+                    </p>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="bg-blue-950/40 border border-slate-800 p-8 rounded-2xl flex flex-col items-center hover:border-brand-lime/40 transition-colors group">
+                    <div class="w-16 h-16 rounded-2xl bg-brand-blue flex items-center justify-center text-brand-lime text-2xl mb-6 shadow-md group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Analytics</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Mesurez votre temps de recrutement et votre coût d'embauche en temps réel avec précision
+                    </p>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="bg-blue-950/40 border border-slate-800 p-8 rounded-2xl flex flex-col items-center hover:border-brand-lime/40 transition-colors group">
+                    <div class="w-16 h-16 rounded-2xl bg-brand-blue flex items-center justify-center text-brand-lime text-2xl mb-6 shadow-md group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-handshake"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Accompagnement</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Un conseiller dédié au Maroc pour vous aider à optimiser vos annonces et cibler les bons candidats
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Interactive Job Creation Demo & Preview Dashboard -->
+    <section id="post-job-demo" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-brand-accent font-bold text-sm uppercase tracking-wider">Le recrutement, enfin simple et intuitif</span>
+                <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-brand-darkBlue">
+                    Créez votre espace & Recrutez en <span class="text-brand-blue">5 minutes</span>
+                </h2>
+                <p class="mt-4 text-slate-600 max-w-xl mx-auto">
+                    Remplissez ce formulaire d'essai rapide pour voir comment l'offre sera présentée aux candidats !
+                </p>
+            </div>
+
+            <!-- Dashboard Frame Mockup (Matches Screenshot 4) -->
+    <div class="rounded-3xl overflow-hidden shadow-2xl">
+    <video
+        src="video1.mp4"
+        class="w-full block"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto">
+        Your browser does not support the video tag.
+    </video>
+</div>
+            
+
+                        
+                    </main>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before & After Comparison Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-darkBlue">
+                    Trouver des <span class="bg-brand-lime px-2 py-0.5 rounded-lg">Baristas au Maroc</span> : <br>
+                    la différence <span class="text-brand-blue font-black underline decoration-brand-lime decoration-4">CoinCarriere</span>
+                </h2>
+                <p class="mt-4 text-slate-600 max-w-xl mx-auto">
+                    Un poste urgent à pourvoir ? Trouvez le <span class="text-brand-blue font-bold">barista idéal</span> en quelques jours seulement grâce à notre algorithme intelligent.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                <!-- Avant: Recrutement Traditionnel -->
+                <div class="border-2 border-slate-100 rounded-3xl p-8 hover:shadow-xl transition-all duration-300 bg-slate-50/50">
+                    <div class="flex items-center gap-4 mb-8">
+                        <div class="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center text-red-600 font-extrabold">
+                            <i class="fa-solid fa-xmark text-xl"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs uppercase tracking-wider font-bold text-slate-400">Méthode ancienne</span>
+                            <h3 class="text-xl font-extrabold text-slate-800">AVANT - RECRUTEMENT TRADITIONNEL</h3>
+                        </div>
+                    </div>
+
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3">
+                            <span class="w-6 h-6 rounded-full bg-red-100 text-red-600 flex items-center justify-center text-xs font-bold shrink-0">✕</span>
+                            <span class="text-slate-600 font-medium">Tri manuel de plus de 200+ CVs non qualifiés.</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-6 h-6 rounded-full bg-red-100 text-red-600 flex items-center justify-center text-xs font-bold shrink-0">✕</span>
+                            <span class="text-slate-600 font-medium">2 à 4 semaines d'attente moyenne pour un profil.</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-6 h-6 rounded-full bg-red-100 text-red-600 flex items-center justify-center text-xs font-bold shrink-0">✕</span>
+                            <span class="text-slate-600 font-medium">Difficultés à vérifier les compétences réelles en espresso et latte art.</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-6 h-6 rounded-full bg-red-100 text-red-600 flex items-center justify-center text-xs font-bold shrink-0">✕</span>
+                            <span class="text-slate-600 font-medium">Risque d'erreurs de recrutement coûteuses.</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-6 h-6 rounded-full bg-red-100 text-red-600 flex items-center justify-center text-xs font-bold shrink-0">✕</span>
+                            <span class="text-slate-600 font-medium">Coûts élevés de recrutement (temps et ressources dédiées).</span>
+                        </li>
+                    </ul>
+
+                    <div class="mt-8 bg-red-50/50 p-4 rounded-2xl border border-red-100 text-center">
+                        <p class="text-sm font-semibold text-red-800">RÉSULTAT : Perte de clients à cause d'un manque de staff ou d'un service lent.</p>
+                    </div>
+                </div>
+
+                <!-- Après: Avec Coin Carriere -->
+                <div class="border-2 border-brand-blue/30 rounded-3xl p-8 hover:shadow-xl transition-all duration-300 bg-blue-50/20 relative overflow-hidden">
+                    <!-- Featured Corner Ribbon -->
+                    
+
+                    <div class="flex items-center gap-4 mb-8">
+                        <div class="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center text-green-600 font-extrabold">
+                            <i class="fa-solid fa-check text-xl"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs uppercase tracking-wider font-bold text-brand-blue">Solution Moderne</span>
+                            <h3 class="text-xl font-extrabold text-brand-darkBlue">APRÈS - AVEC COIN CARRIERE</h3>
+                        </div>
+                    </div>
+
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3">
+                            <span class="w-6 h-6 rounded-full bg-green-100 text-green-600 flex items-center justify-center text-xs font-bold shrink-0">✓</span>
+                            <span class="text-slate-800 font-semibold">Sourcing intelligent et instantané via notre IA.</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-6 h-6 rounded-full bg-green-100 text-green-600 flex items-center justify-center text-xs font-bold shrink-0">✓</span>
+                            <span class="text-slate-800 font-semibold">Seulement 3 à 7 jours pour recruter le profil idéal.</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-6 h-6 rounded-full bg-green-100 text-green-600 flex items-center justify-center text-xs font-bold shrink-0">✓</span>
+                            <span class="text-slate-800 font-semibold">Profils déjà testés et pré-qualifiés (rapidité, contact client, café).</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-6 h-6 rounded-full bg-green-100 text-green-600 flex items-center justify-center text-xs font-bold shrink-0">✓</span>
+                            <span class="text-slate-800 font-semibold">Matching ultra-précis avec vos critères spécifiques.</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-6 h-6 rounded-full bg-green-100 text-green-600 flex items-center justify-center text-xs font-bold shrink-0">✓</span>
+                            <span class="text-slate-800 font-semibold">Gain de temps massif & ROI immédiat garanti.</span>
+                        </li>
+                    </ul>
+
+                    <div class="mt-8 bg-brand-lime/20 p-4 rounded-2xl border border-brand-limeDark/30 text-center">
+                        <p class="text-sm font-extrabold text-brand-darkBlue">RÉSULTAT : Recrutez vite et trouvez des baristas opérationnels dès le jour J.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Small Badges below comparison -->
+            <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                <div class="p-4 bg-slate-50 rounded-2xl border border-slate-100">
+                    <i class="fa-solid fa-brain text-brand-blue text-2xl mb-2"></i>
+                    <h4 class="font-bold text-slate-800 text-sm">IA & TECHNOLOGIE</h4>
+                    <p class="text-xs text-slate-500 mt-1">Algorithme de pointe au service de la restauration</p>
+                </div>
+                <div class="p-4 bg-slate-50 rounded-2xl border border-slate-100">
+                    <i class="fa-solid fa-user-shield text-brand-blue text-2xl mb-2"></i>
+                    <h4 class="font-bold text-slate-800 text-sm">PROFILS VÉRIFIÉS</h4>
+                    <p class="text-xs text-slate-500 mt-1">Expérience et compétences validées</p>
+                </div>
+                <div class="p-4 bg-slate-50 rounded-2xl border border-slate-100">
+                    <i class="fa-solid fa-arrow-trend-up text-brand-blue text-2xl mb-2"></i>
+                    <h4 class="font-bold text-slate-800 text-sm">PLUS DE RENDEMENT</h4>
+                    <p class="text-xs text-slate-500 mt-1">Pas de sous-effectif, service impeccable</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Banner (Matches Screenshot 6) -->
+    <section class="relative py-24 bg-slate-900 text-white overflow-hidden">
+        <!-- Parallax/Background Overlay containing coffee patterns -->
+        <div class="absolute inset-0 z-0 opacity-40 mix-blend-overlay bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&q=80&w=1600');"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-900/80 to-slate-950/90 z-0"></div>
+
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-8">
+            <h2 class="text-4xl sm:text-5xl font-black text-white leading-tight">
+                Votre prochain <span class="bg-brand-lime text-brand-darkBlue px-3 py-1 inline-block rounded-xl transform -rotate-1">Barista</span> commence ici
+            </h2>
+            <p class="text-lg md:text-xl text-slate-300 font-medium">
+                Recrutez sans risque (<span class="text-brand-lime font-extrabold text-2xl">0 DH</span> à l'inscription)
+            </p>
+
+            <div class="pt-4 flex flex-col items-center justify-center gap-6">
+                <a href="https://coincarriere.com/register?type=company" target="_blank" class="bg-brand-lime hover:bg-brand-limeDark text-brand-darkBlue font-black text-xl px-10 py-5 rounded-full shadow-2xl hover:shadow-brand-lime/30 transition-all duration-200 transform hover:-translate-y-1">
+                 Rejoindre Coin Carrière
+                </a>
+
+                <!-- Checkmarks list -->
+                <div class="flex flex-wrap justify-center gap-6 text-sm md:text-base font-semibold text-slate-200">
+                    <span class="flex items-center gap-2"><i class="fa-solid fa-square-check text-brand-lime text-lg"></i> Activation immédiate</span>
+                    <span class="flex items-center gap-2"><i class="fa-solid fa-square-check text-brand-lime text-lg"></i> Sans engagement</span>
+                    <span class="flex items-center gap-2"><i class="fa-solid fa-square-check text-brand-lime text-lg"></i> 0 Risque</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6 pb-8 border-b border-slate-900">
+    <!-- Footer Logo -->
+    <div class="flex items-center">
+        <img src="Logo1.png" alt="Coin Carriere logo" class="h-10 w-auto object-contain" />
+    </div>
+
+    <!-- Simple Links -->
+    <div class="flex flex-wrap justify-center gap-8 text-sm">
+        <a href="https://coincarriere.com/fr/privacy/" target="_blank" class="hover:text-white transition-colors">Confidentialité</a>
+        <a href="https://coincarriere.com/fr/terms/" target="_blank" class="hover:text-white transition-colors">Conditions</a>
+        <a href="https://coincarriere.com/fr/contact/" target="_blank" class="hover:text-white transition-colors">Contact</a>
+    </div>
+</div>
+            <div class="pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs">
+                <p>&copy; 2026 Coin Carriere Maroc. Tous droits réservés.</p>
+                <div class="flex gap-4">
+                    <a href="https://www.linkedin.com/company/coin-carriere/posts/?feedView=all" target="_blank" class="w-8 h-8 rounded-full bg-slate-900 hover:bg-slate-800 flex items-center justify-center text-white transition-colors"><i class="fa-brands fa-linkedin"></i></a>
+<a href="https://web.facebook.com/carrierecoin/" target="_blank" class="w-8 h-8 rounded-full bg-slate-900 hover:bg-slate-800 flex items-center justify-center text-white transition-colors"><i class="fa-brands fa-facebook"></i></a>
+<a href="https://www.instagram.com/coin.carriere/" target="_blank" class="w-8 h-8 rounded-full bg-slate-900 hover:bg-slate-800 flex items-center justify-center text-white transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+
+    <!-- Script Section -->
+    <script>
+        // Modal State Managers
+        function openModal(tab = 'login') {
+            const modal = document.getElementById('auth-modal');
+            const container = document.getElementById('modal-container');
+            modal.classList.remove('opacity-0', 'pointer-events-none');
+            container.classList.remove('scale-95');
+            container.classList.add('scale-100');
+            switchTab(tab);
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('auth-modal');
+            const container = document.getElementById('modal-container');
+            modal.classList.add('opacity-0', 'pointer-events-none');
+            container.classList.remove('scale-100');
+            container.classList.add('scale-95');
+        }
+
+        function switchTab(tab) {
+            const tabLogin = document.getElementById('tab-login');
+            const tabRegister = document.getElementById('tab-register');
+            const formLogin = document.getElementById('form-login');
+            const formRegister = document.getElementById('form-register');
+
+            if (tab === 'login') {
+                tabLogin.className = "flex-1 pb-3 text-center font-bold text-slate-800 border-b-2 border-brand-blue";
+                tabRegister.className = "flex-1 pb-3 text-center font-bold text-slate-400 border-b-2 border-transparent";
+                formLogin.classList.remove('hidden');
+                formRegister.classList.add('hidden');
+            } else {
+                tabRegister.className = "flex-1 pb-3 text-center font-bold text-slate-800 border-b-2 border-brand-blue";
+                tabLogin.className = "flex-1 pb-3 text-center font-bold text-slate-400 border-b-2 border-transparent";
+                formRegister.classList.remove('hidden');
+                formLogin.classList.add('hidden');
+            }
+        }
+
+        // Job Posting Simulation
+        function simulateJobPosting() {
+            const title = document.getElementById('job-title').value;
+            const type = document.getElementById('job-type').value;
+            const location = document.getElementById('job-loc').value;
+
+            const toast = document.getElementById('toast-success');
+            
+            // Customize toast body with form fields values
+            toast.querySelector('h4').textContent = `Offre de ${title} publiée !`;
+            toast.querySelector('p').textContent = `Votre annonce en contrat ${type} à ${location} a été mise en ligne et soumise à vérification.`;
+
+            // Trigger visual feedback (Slide-in)
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            // Slide out after 5 seconds
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+                toast.classList.remove('translate-y-0', 'opacity-100');
+            }, 5000);
+        }
+
+        // Authentication form handler
+        function handleAuth(event, type) {
+            event.preventDefault();
+            closeModal();
+            
+            const toast = document.getElementById('toast-success');
+            toast.querySelector('h4').textContent = type === 'login' ? "Connexion réussie !" : "Compte créé !";
+            toast.querySelector('p').textContent = type === 'login' 
+                ? "Bienvenue de retour dans votre espace Coin Carriere."
+                : "Votre compte est en cours d'activation. Un email de validation a été envoyé.";
+            
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+                toast.classList.remove('translate-y-0', 'opacity-100');
+            }, 4000);
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('auth-modal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
